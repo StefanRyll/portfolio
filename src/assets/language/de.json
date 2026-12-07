@@ -12,9 +12,9 @@
   },
   "about": {
     "headline": "Über mich",
-    "aboutMeText": "Hallo, ich bin Stefan Ryll und bin ein Frontend-Entwickler aus Worms in Deutschland. Durch ein intensives Trainingsprogramm habe ich die neuesten Webtechnologien erlernt, die es mir ermöglichen, innovative Webanwendungen zu entwickeln.",
-    "aboutMeLight": "Mit jahrelanger Erfahrung im Kundenservice bringe ich einen kundenorientierten Ansatz mit in die Entwicklung von Webanwendungen ein. Ziel ist es, benutzerfreundliche Lösungen zu schaffen, die intuitiv sind und ein hohes Benutzererlebnis bieten.",
-    "aboutMePuzzle": "Ich zeichne mich durch eine komplexe Denkweise, starke analytische Fähigkeiten und ein gut entwickeltes räumliches Vorstellungsvermögen aus. Zudem bin ich kreativ und finde innovative Lösungen für anspruchsvolle Probleme. Mit meinem erworbenen Wissen und meinen Kommunikationsfähigkeiten bin ich gut gerüstet, um auch große Herausforderungen erfolgreich zu meistern."
+    "aboutMeText": "Hallo, ich bin Stefan Ryll, Frontend-Entwickler aus Worms. Mein Schwerpunkt liegt auf der Entwicklung moderner, responsiver Webanwendungen mit JavaScript, TypeScript und Frameworks wie Angular und Vue.js. Aktuell erweitere ich meine Kenntnisse in der Backend-Entwicklung mit Python und Django, um mich langfristig zum Full-Stack-Entwickler weiterzuentwickeln.",
+    "aboutMeLight": "Durch meine langjährige Erfahrung im Kundenservice bringe ich ein ausgeprägtes Verständnis für die Bedürfnisse von Anwendern mit. Bei der Entwicklung lege ich besonderen Wert auf Benutzerfreundlichkeit, Funktionalität und eine übersichtliche Gestaltung.",
+    "aboutMePuzzle": "Meine Arbeitsweise ist analytisch, strukturiert und lösungsorientiert. Ich beschäftige mich intensiv mit Clean Code, objektorientierter Programmierung und der kontinuierlichen Verbesserung bestehender Anwendungen. Dabei ist es mir wichtig, technische Zusammenhänge zu verstehen und nachhaltige, wartbare Lösungen zu entwickeln."
   },
   "projects": {
     "headline": "Projekte",

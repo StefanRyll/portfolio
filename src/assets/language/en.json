@@ -11,10 +11,10 @@
     "contact": "Contact"
   },
   "about": {
-    "headline": "About",
-    "aboutMeText": "Hello, I am Stefan Ryll and I am a Frontend developer from Worms City in Germany. Through an intensive training program, I have learned the latest web technologies, enabling me to develop innovative web applications.",
-    "aboutMeLight": "With years of experience in customer service, I bring a customer-oriented approach to the development of web applications. The goal is to create user-friendly solutions that are intuitive and provide a high level of user experience.",
-    "aboutMePuzzle": "I am characterized by a complex way of thinking, strong analytical skills, and a well-developed spatial awareness. Additionally, I am creative and find innovative solutions to challenging problems. With my acquired knowledge and communication skills, I am well-equipped to successfully tackle even major challenges."
+    "headline": "About me",
+    "aboutMeText": "Hello, I'm Stefan Ryll, a frontend developer based in Worms, Germany. I focus on building modern, responsive web applications using JavaScript, TypeScript, and frameworks such as Angular and Vue.js. I am currently expanding my backend development skills with Python and Django to become a full-stack developer.",
+    "aboutMeLight": "With years of experience in customer service, I bring a strong understanding of user needs to software development. I place particular emphasis on usability, functionality, and clear interface design.",
+    "aboutMePuzzle": "My approach to development is analytical, structured, and solution-oriented. I focus on clean code, object-oriented programming, and the continuous improvement of existing applications. Understanding technical concepts and developing sustainable, maintainable solutions are important to me."
   },
   "projects": {
     "headline": "Projects",
