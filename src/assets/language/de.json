@@ -18,7 +18,7 @@
   },
   "projects": {
     "headline": "Projekte",
-    "join": "Mein Kanban-Board kombiniert Kontaktmanagement und Aufgabenplanung in einem nahtlosen, benutzerfreundlichen Tool. Es ermöglicht eine effiziente Kontaktspeicherung, einfache Aufgabenerstellung und eine strukturierte Organisation. Mit unserer intuitiven Drag-and-Drop-Oberfläche behalten Sie Ihre Projekte stets im Blick und steigern Ihre Produktivität.",
+    "join": "Join ist eine webbasierte Kanban-Anwendung zur Aufgabenplanung und Kontaktverwaltung mit intuitiver Drag-and-Drop-Oberfläche. Das ursprünglich im Team entwickelte Projekt wurde von mir eigenständig technisch überarbeitet und um Firebase Authentication sowie Cloud Firestore erweitert. Schwerpunkte der Weiterentwicklung waren Clean Code, persistente Datenspeicherung, Fehlerbehandlung und responsives Design.",
     "elPolloLoco": "El Pollo Loco ist ein kompaktes Jump-and-Run-Spiel im Cartoon-Stil. Ziel ist es, Feinde mit gezielten Sprüngen zu besiegen und den Endgegner mit geschickt geworfenen Salsa-Flaschen auszutricksen. Vorsicht: Der Endgegner kann vorwärts stürmen.",
     "weatherForYou": "Weather For You ist eine moderne Wetteranwendung, entwickelt mit Vue.js, Tailwind CSS und der OpenWeather API. Nutzer können weltweit nach Städten suchen, aktuelle Wetterdaten abrufen, Favoriten speichern und eine detaillierte Wettervorhersage für die kommenden Tage einsehen. Besonderer Fokus lag auf einer sauberen Komponentenstruktur, responsivem Design, API-Integration und einer benutzerfreundlichen Oberfläche."
   },
@@ -41,7 +41,7 @@
   },
   "imprint": {
     "headline": "Impressum",
-    "paragraph": "Angaben gemäß § 5 TMG",
+    "paragraph": "Angaben gemäß § 5 DDG",
     "contact": "Kontakt",
     "phone": "Telefon",
     "email": "E-Mail",
@@ -52,22 +52,30 @@
   },
   "privacy": {
     "headline": "Datenschutzerklärung",
-    "1.paragraph": "1. Erfassung von Informationen",
-    "1.paragraphText": "Wir sammeln personenbezogene Daten von Besuchern unserer Website, wenn sie über das Kontaktformular mit uns in Kontakt treten. Die Angabe Ihres Namens, Ihrer E-Mail-Adresse und des Inhalts Ihrer Nachricht ist erforderlich, um Ihre Anfrage zu bearbeiten.",
-    "2.paragraph": "2. Nutzung der Informationen",
-    "2.paragraphText": "Die von Ihnen bereitgestellten personenbezogenen Daten werden ausschließlich zur Beantwortung Ihrer Anfragen verwendet. Diese Informationen werden nicht mit Dritten geteilt oder für andere Zwecke verwendet.",
-    "3.paragraph": "3. Cookies und Tracking",
-    "3.paragraphText": "Unsere Website verwendet keine Cookies oder andere Tracking-Technologien, um das Verhalten der Besucher zu überwachen oder Informationen über deren Nutzung der Website zu sammeln.",
-    "4.paragraph": "4. Weitergabe von Informationen an Dritte",
-    "4.paragraphText": "Wir geben Ihre personenbezogenen Daten nicht an Dritte weiter. Ihre Informationen bleiben vertraulich und werden nur für die direkte Kommunikation zwischen Ihnen und uns verwendet.",
-    "5.paragraph": "5. Sicherheit",
-    "5.paragraphText": "Wir ergreifen geeignete Maßnahmen, um die Sicherheit Ihrer persönlichen Informationen zu gewährleisten und sie vor unbefugtem Zugriff, Verlust, Missbrauch oder Veränderungen zu schützen. Bitte beachten Sie, dass keine Datenübertragung über das Internet vollständig sicher garantiert werden kann und wir die Sicherheit von Daten, die an unsere Website gesendet werden, nicht gewährleisten können.",
-    "6.paragraph": "6. Nutzerrechte",
-    "6.paragraphText": "Da keine Registrierung auf unserer Website erforderlich ist, sammeln wir nur Informationen, die über das Kontaktformular bereitgestellt werden. Sie haben das Recht, Informationen über Ihre gespeicherten personenbezogenen Daten sowie deren Korrektur oder Löschung zu beantragen, soweit dies rechtlich zulässig ist.",
-    "7.paragraph": "7. Kontaktinformationen",
-    "7.paragraphText1": "Bei Fragen oder Anliegen zum Schutz Ihrer Daten durch uns erreichen Sie uns jederzeit per E-Mail unter ",
-    "7.paragraphText2": "Verantwortlich für die Datenbearbeitungen, die über diese Website erfolgen, ist:",
-    "8.changes": "Änderungen der Datenschutzrichtlinie",
-    "8.changesText": "Wir behalten uns das Recht vor, diese Datenschutzrichtlinie zu ändern. Wir werden Sie angemessen über alle wesentlichen Änderungen informieren. Die fortgesetzte Nutzung unserer Website nach solchen Änderungen gilt als Ihre Zustimmung zu unseren aktualisierten Praktiken."
+
+    "1.paragraph": "1. Allgemeine Informationen",
+    "1.paragraphText": "Der Schutz Ihrer personenbezogenen Daten ist mir wichtig. Personenbezogene Daten werden auf dieser Website unter Beachtung der Datenschutz-Grundverordnung (DSGVO) und der geltenden gesetzlichen Datenschutzbestimmungen verarbeitet. Das Portfolio selbst verwendet keine Cookies, keinen Local Storage, keinen Session Storage und keine Tracking- oder Analysewerkzeuge. Verlinkte Projektanwendungen können personenbezogene Daten eigenständig verarbeiten. Bitte beachten Sie die jeweiligen Datenschutzerklärungen dieser Anwendungen.",
+
+    "2.paragraph": "2. Hosting und Server-Logfiles",
+    "2.paragraphText": "Diese Website wird bei der STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, Deutschland, gehostet. Beim Aufruf der Website können technisch erforderliche Daten wie IP-Adresse, Browsertyp, Betriebssystem, Datum und Uhrzeit des Zugriffs sowie aufgerufene Seiten in Server-Logfiles verarbeitet werden. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht in der sicheren, stabilen und zuverlässigen Bereitstellung dieser Website. Besucher-Logfiles werden von STRATO maximal 7 Tage gespeichert. Sonstige Hosting-Logdaten werden nach spätestens 12 Monaten gelöscht.",
+
+    "3.paragraph": "3. Kontaktformular und E-Mail-Kommunikation",
+    "3.paragraphText": "Wenn Sie mich über das Kontaktformular oder per E-Mail kontaktieren, werden die von Ihnen angegebenen personenbezogenen Daten, insbesondere Ihr Name, Ihre E-Mail-Adresse und der Inhalt Ihrer Nachricht, zur Bearbeitung Ihrer Anfrage verarbeitet. Die Daten des Kontaktformulars werden serverseitig per PHP an mein bei STRATO gehostetes E-Mail-Postfach übermittelt. Eine zusätzliche Speicherung der Formulardaten in einer anwendungseigenen Datenbank erfolgt nicht. Die Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen oder vorvertraglichen Anfragen beziehungsweise gemäß Art. 6 Abs. 1 lit. f DSGVO bei sonstigen Anfragen. Das berechtigte Interesse besteht in der Bearbeitung und Beantwortung Ihrer Anfrage. Die Daten werden gelöscht, sobald sie für die Bearbeitung Ihrer Anfrage nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Technische E-Mail-Logfiles werden von STRATO maximal 6 Monate nach ihrer Entstehung gespeichert.",
+
+    "4.paragraph": "4. Empfänger personenbezogener Daten",
+    "4.paragraphText": "Personenbezogene Daten werden nur verarbeitet oder weitergegeben, soweit dies zur Bereitstellung der Website, zur Bearbeitung Ihrer Anfrage oder zur Erfüllung gesetzlicher Verpflichtungen erforderlich ist. Die STRATO GmbH ist als Hosting- und E-Mail-Dienstleister an der Verarbeitung beteiligt. Mit STRATO wurde ein Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO abgeschlossen. Eine Weitergabe personenbezogener Daten zu Werbezwecken erfolgt nicht.",
+
+    "5.paragraph": "5. SSL- und TLS-Verschlüsselung",
+    "5.paragraphText": "Diese Website verwendet eine SSL- beziehungsweise TLS-Verschlüsselung, um die Übertragung vertraulicher Inhalte zu schützen. Eine verschlüsselte Verbindung erkennen Sie an der Verwendung von HTTPS in der Adresszeile Ihres Browsers.",
+
+    "6.paragraph": "6. Ihre Rechte",
+    "6.paragraphText": "Sie haben nach Maßgabe der gesetzlichen Voraussetzungen das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO), Datenübertragbarkeit (Art. 20 DSGVO) sowie Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten (Art. 21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Darüber hinaus haben Sie gemäß Art. 77 DSGVO das Recht, sich bei einer zuständigen Datenschutzaufsichtsbehörde zu beschweren.",
+
+    "7.paragraph": "7. Verantwortlicher und Kontaktinformationen",
+    "7.paragraphText1": "Bei Fragen zum Datenschutz oder zur Ausübung Ihrer Rechte erreichen Sie mich per E-Mail unter ",
+    "7.paragraphText2": "Verantwortlich für die Verarbeitung personenbezogener Daten auf dieser Website ist:",
+
+    "8.changes": "8. Änderungen dieser Datenschutzerklärung",
+    "8.changesText": "Diese Datenschutzerklärung wird bei Änderungen der gesetzlichen Anforderungen oder der technischen und organisatorischen Gegebenheiten dieser Website entsprechend angepasst."
   }
 }

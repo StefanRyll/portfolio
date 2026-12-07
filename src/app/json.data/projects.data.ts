@@ -1,7 +1,7 @@
 export const PROJECTS = [
   {
     name: 'Join',
-    language: 'HTML | CSS | JavaScript',
+    language: '	JavaScript | Firebase | Vite',
     description: 'projects.join',
     image: '/assets/img/projects-img/join.png',
     git: 'https://github.com/StefanRyll/join_704',
@@ -9,7 +9,7 @@ export const PROJECTS = [
   },
   {
     name: 'El Pollo Loco',
-    language: 'HTML | CSS | JavaScript',
+    language: 'JavaScript | Canvas API | OOP',
     description: 'projects.elPolloLoco',
     image: '/assets/img/projects-img/elpolloloco.png',
     git: 'https://github.com/StefanRyll/el-pollo-loco',
