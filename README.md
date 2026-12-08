@@ -20,6 +20,24 @@ towards full-stack development with a focus on Python and Django.
 - Contact form with server-side email handling
 - Legal notice and privacy policy
 
+## Screenshots
+
+### Home
+
+![Home](docs/screenshots/home.png)
+
+### Technical Skills
+
+![Technical Skills](docs/screenshots/skills.png)
+
+### Featured Projects
+
+![Featured Projects](docs/screenshots/projects.png)
+
+### Mobile View
+
+![Mobile View](docs/screenshots/mobile.png)
+
 ## Technologies
 
 ### Frontend
